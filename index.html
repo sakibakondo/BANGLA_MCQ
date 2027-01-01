@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>বাংলা MCQ | HSC বাংলা ১ম পত্র</title>
+<style>
+:root{--bg:#080d18;--panel:#111b2e;--blue:#2584ff;--text:#f3f7ff;--muted:#aab8cc;--line:#263650}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,"Noto Sans Bengali",sans-serif}
+header{padding:26px 18px;background:linear-gradient(135deg,#071a3a,#102b55);border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:auto}h1{margin:0;font-size:30px}header p{color:#c4d7f5;margin:8px 0 0}
+main{padding:18px}.badge{display:inline-block;background:#123c73;color:#cfe5ff;padding:6px 11px;border-radius:20px;font-size:13px;margin:16px 0}
+h2{font-size:20px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:17px;margin:13px 0}
+button{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 15px;font-size:15px;font-weight:650;cursor:pointer;margin:5px 5px 5px 0}
+.option{display:block;width:100%;text-align:left;background:#1b2a43;border:1px solid #304766}
+.option:focus,.option:hover{background:#25436b}.muted{color:var(--muted)}#answer{font-weight:700;color:#7de0a2;min-height:25px}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>বাংলা MCQ</h1><p>HSC বাংলা ১ম পত্রের অনুশীলন প্ল্যাটফর্ম</p></div></header>
+<main class="wrap">
+<div class="badge">সম্পূর্ণ বিনামূল্যে • HSC প্রস্তুতি</div>
+<section class="card">
+<h2>অনুশীলন শুরু করো</h2>
+<p class="muted">নমুনা MCQ — সঠিক উত্তর দেখতে অপশনে চাপ দাও।</p>
+<div id="question"></div><div id="options"></div><p id="answer" aria-live="polite"></p>
+<button onclick="nextQuestion()">পরের প্রশ্ন</button>
+</section>
+<section class="card">
+<h2>যা যা থাকছে</h2>
+<p>📘 অধ্যায়ভিত্তিক MCQ</p><p>📝 অনুশীলন পরীক্ষা ও স্কোর</p><p>🔎 প্রশ্ন খোঁজার সুবিধা</p><p>⭐ ভুল উত্তর ও বুকমার্ক</p>
+<p class="muted">এটি প্রাথমিক ওয়েব ডেমো। পূর্ণ প্রশ্নভান্ডার, নিরাপদ অ্যাডমিন লগইন, অনলাইন লিডারবোর্ড ও বহু-ব্যবহারকারীর ডেটার জন্য সার্ভার/ডেটাবেস যুক্ত করতে হবে।</p>
+</section>
+</main>
+<footer>Founder: Sakib Akondo</footer>
+<script>
+const qs=[
+{q:"‘সোনার তরী’ কাব্যগ্রন্থের রচয়িতা কে?",o:["কাজী নজরুল ইসলাম","রবীন্দ্রনাথ ঠাকুর","জসীমউদ্দীন","জীবনানন্দ দাশ"],a:1},
+{q:"বাংলা সাহিত্যের বিদ্রোহী কবি হিসেবে কে পরিচিত?",o:["মাইকেল মধুসূদন দত্ত","সুকান্ত ভট্টাচার্য","কাজী নজরুল ইসলাম","শামসুর রাহমান"],a:2},
+{q:"‘নকশী কাঁথার মাঠ’ কাব্যের রচয়িতা কে?",o:["জসীমউদ্দীন","রবীন্দ্রনাথ ঠাকুর","আল মাহমুদ","সুফিয়া কামাল"],a:0}
+];let i=0;
+function show(){const x=qs[i];document.getElementById('question').textContent=(i+1)+'. '+x.q;document.getElementById('options').innerHTML='';document.getElementById('answer').textContent='';x.o.forEach((v,n)=>{const b=document.createElement('button');b.className='option';b.textContent=v;b.onclick=()=>{document.getElementById('answer').textContent=n===x.a?'সঠিক উত্তর!':'সঠিক উত্তর: '+x.o[x.a]};document.getElementById('options').appendChild(b)})}
+function nextQuestion(){i=(i+1)%qs.length;show()}show();
+</script>
+</body></html>
