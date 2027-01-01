@@ -1,0 +1,8 @@
+{
+  "name": "বাংলা MCQ",
+  "short_name": "বাংলা MCQ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#071a35",
+  "theme_color": "#0755c9"
+}
